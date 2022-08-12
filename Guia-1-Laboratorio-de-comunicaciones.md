@@ -9,8 +9,8 @@ Lo primero que se realiza es el código de la interfaz gráfica asignando 4 boto
 Con esta práctica se busca aprender a manejar la comunicación necesaria para un RS232, evaluando los conocimientos necesarios para diseñar la interfaz y ver el comportamiento de cada señal, reconociendo las diferentes maneras de optimizar procesos digitales.
 
 ## Esquema
-![Optional Text](C:\Users\juanj\Downloads\esquema.jpg)
-C:\Users\juanj\Downloads\esquema.jpg
+![Optional Text](C:/Users/juanj/Downloads/esquema.jpg)
+
 ## Materiales
 ## Conceptos teóricos
 ## Resultados
