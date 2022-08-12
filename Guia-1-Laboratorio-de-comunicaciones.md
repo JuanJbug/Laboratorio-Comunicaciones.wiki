@@ -60,53 +60,98 @@ Para los conceptos básicos se utilizó programación en Arduino, la cual ayuda 
 
 ***Código de Arduino***
 Para la comunicación serial y poder enviar los datos a la interfaz gráfica se utilizó este código en el software Arduino:
+
 > const int LM = A0;
+
 > const int FR = A1;
-> const int Trigger = 3;   
-> const int Echo = 4;  
->  int LmValue = 0;
->  int FrValue = 0;
->  char lec;
-> void setup() {
->   Serial.begin(9600);
->   pinMode(Trigger, OUTPUT); 
->   pinMode(Echo, INPUT);  
->   digitalWrite(Trigger, LOW);
-> }
-> void loop() {
->   ////////////////////////////////// ULTRASONICO ////////////////////////////////////////////////
->   long t; //timepo que demora en llegar el eco
->   int d; //distancia en centimetros 
->   digitalWrite(Trigger, HIGH);
->   delayMicroseconds(10);         
->   digitalWrite(Trigger, LOW);
->   t = pulseIn(Echo, HIGH); //obtenemos el ancho del pulso
->   d = t/59;   //135
+
+> const int Trigger = 3;
+   
+> const int Echo = 4;
   
->   /////////////////////////////////////////// LM 35 /////////////////////////////////////////////  
+>  int LmValue = 0;
+
+>  int FrValue = 0;
+
+>  char lec;
+
+> void setup() {
+
+>   Serial.begin(9600);
+
+>   pinMode(Trigger, OUTPUT); 
+
+>   pinMode(Echo, INPUT); 
+ 
+>   digitalWrite(Trigger, LOW);
+
+> }
+
+> void loop() {
+
+>   ////////////////////////////////// ULTRASONICO ////////////////////////////////////////////////
+
+>   long t; //timepo que demora en llegar el eco
+
+>   int d; //distancia en centimetros
+ 
+>   digitalWrite(Trigger, HIGH);
+
+>   delayMicroseconds(10); 
+        
+>   digitalWrite(Trigger, LOW);
+
+>   t = pulseIn(Echo, HIGH); //obtenemos el ancho del pulso
+
+>   d = t/59;   //135
+
+  
+>   /////////////////////////////////////////// LM 35 /////////////////////////////////////////////
+  
 >     LmValue= analogRead(LM);  //50
 
+
 >   ////////////////////////////////// FOTORESISTENCIA ////////////////////////////////////////////
+
 >     FrValue = analogRead(FR); //1023M 40m
+
     
 >   ////////////////////////////////// COMUNICACION ///////////////////////////////////////////////
+
 >   if (Serial.available() != 0){
+
 >        lec = Serial.read();
+
 >         if (lec == 'a'){
+
 >                 Serial.print(d);
+
 >        }else if (lec == 'b'){
+
 >           Serial.print(LmValue);
+
 >        }else if(lec == 'c'){
+
 >           Serial.println(FrValue);
->        }else if (lec == 'd'){      
+
+>        }else if (lec == 'd'){ 
+     
 >           Serial.print(d);
+
 >           Serial.print(";");
+
 >           Serial.print(LmValue);
+
 >           Serial.print(";");
->           Serial.println(FrValue);  
+
+>           Serial.println(FrValue); 
+ 
 >        }
+
 >   }
+
 >  delay (200);
+
 > }
 
 
@@ -116,13 +161,21 @@ Haciendo uso del protocolo, permitió al micrcontrolador leer de manera continua
 
 ## Bibliografía
 > [1] por, “Informe comunicación por protocolo RS-232 - Trabajos - Carlos319339,” Clubensayos.com, Oct. 22, 2021. https://www.clubensayos.com/Tecnolog%C3%ADa/Informe-comunicaci%C3%B3n-por-protocolo-RS-232/5382746.html (accessed Aug. 12, 2022).
+
 > [2] Microsoft, “Visual Studio Code,” Visualstudio.com, Nov. 03, 2021. https://code.visualstudio.com/docs/supporting/FAQ (accessed Aug. 12, 2022).
+
 > [3] “¿Qué es Python? | Guía de Python para principiantes de la nube | AWS,” Amazon Web Services, Inc., 2022. https://aws.amazon.com/es/what-is/python/ (accessed Aug. 12, 2022).
+
 > [4] <“Arduino: todo lo que necesitas saber | Aula21,” aula21 | Formación para la Industria, Jun. 17, 2019. https://www.cursosaula21.com/arduino-todo-lo-que-necesitas-saber/ (accessed Aug. 12, 2022).
+
 > [5] Redacción, “Protoboard,” Descubrearduino.com, Mar. 09, 2020. https://descubrearduino.com/protoboard/ (accessed Aug. 12, 2022).‌
+
 > [6] “Sensor de Temperatura analógico LM35,” Naylamp Mechatronics - Perú, 2021. https://naylampmechatronics.com/sensores-temperatura-y-humedad/234-sensor-de-temperatura-analogico-lm35.html#:~:text=LM35%20es%20un%20sensor%20de,una%20precisi%C3%B3n%20de%200.5%C2%BAC. (accessed Aug. 12, 2022).
+
 > [7] Ingeniería Mecafenix, “Aprende como funcionan los sensores ultrasónicos,” Ingeniería Mecafenix, Jun. 2021. https://www.ingmecafenix.com/automatizacion/ultrasonico/ (accessed Aug. 12, 2022).
+
 > [8] https:// “Fotorresistencia: Definición, características y tipos - IngenieríaElectrónica,” IngenieríaElectrónica, Jan. 12, 2017. https://ingenieriaelectronica.org/fotorresistencia-definicion-caracteristicas-y-tipos/ (accessed Aug. 12, 2022).
+
 > [9] Serial Port Monitor, “Serial Port Monitor,” Serial Port Monitor, Apr. 02, 2020. https://www.serial-port-monitor.org/es/articles/serial-communication/rs232-interface/#:~:text=de%20enlace%20RS232-,%C2%BFQu%C3%A9%20es%20el%20protocolo%20RS232%3F,de%20la%20conexi%C3%B3n%20serie%20RS232. (accessed Aug. 12, 2022).
 ‌
 ‌
