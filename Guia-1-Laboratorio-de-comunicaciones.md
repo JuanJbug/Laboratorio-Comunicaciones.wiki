@@ -1,4 +1,5 @@
-# Guia 1 Laboratotio de comunicaciones Protocolo de comunicación
+# Guia 1 Laboratotio de comunicaciones 
+# Protocolo de comunicación
 ## Descripción
 En este artículo se observará, el desarrollo de un código para la comunicación con un RS232. A través de una interfaz gráfica en Python, por medio de Visual Studio Code y controlado por Arduino, el programa será el encargado de leer, analizar y mostrar las señales de 3 sensores: LM35, ultrasónico y fotosensible.
 
@@ -61,7 +62,8 @@ Para los conceptos básicos se utilizó programación en Arduino, la cual ayuda 
 
 ## Conclusiones
 
-Haciendo uso del protocolo, permitió al micrcontrolador leer de manera continua el valor de cada variable para los sensores de temperatura, distancia y luminisidad, ya sea individualmente como al mismo tiempo. Al seleccionar el botón actualizar, las tres variables se muestran correcta y continuamente. Todo esto se logra observar gracias a la interfaz gráfica desarrollada con Matlab, en la que cuando se accede a cada botón y permite hacer la selección, se puede visualizar cada una de las variables de acuerdo a su correspondiente sensor.  
+Haciendo uso del protocolo, permitió al micrcontrolador leer de manera continua el valor de cada variable para los sensores de temperatura, distancia y luminisidad, ya sea individualmente como al mismo tiempo. Al seleccionar el botón actualizar, las tres variables se muestran correcta y continuamente. Todo esto se logra observar gracias a la interfaz gráfica desarrollada con Matlab, en la que cuando se accede a cada botón y permite hacer la selección, se puede visualizar cada una de las variables de acuerdo a su correspondiente sensor.  El protocolo permitió la comunicación entre 3 sensores, para el intercambio de datos y la salida de gráficos en una interfaz, con sistema dúplex.
+
 ## Bibliografía
 > [1] por, “Informe comunicación por protocolo RS-232 - Trabajos - Carlos319339,” Clubensayos.com, Oct. 22, 2021. https://www.clubensayos.com/Tecnolog%C3%ADa/Informe-comunicaci%C3%B3n-por-protocolo-RS-232/5382746.html (accessed Aug. 12, 2022).
 > [2] Microsoft, “Visual Studio Code,” Visualstudio.com, Nov. 03, 2021. https://code.visualstudio.com/docs/supporting/FAQ (accessed Aug. 12, 2022).
