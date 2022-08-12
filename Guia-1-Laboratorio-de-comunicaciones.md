@@ -26,6 +26,14 @@ Para este proyecto se necesitó tanto software como hardware:
 
 ***Hardware***
 
+**RS232:** es definido como un protocolo de transmisión de datos binarios en serie entre el equipo DTE, siendo un equipo terminal como en este caso es el computador y el equipo DCE, encargado de la comunicación de datos, encontrado al otro extremo de la conexión con una velocidad de 230 Kbps.[9]
+
+![image](https://user-images.githubusercontent.com/111095716/184434637-3a2c98d3-d6a5-489b-affb-1601ae72681a.png)
+
+Funciona la entre un DTE RS232 (ordenador) y un DCE RS232 (módem), nosotros lo estamos utilizando para un ordenador y un microcontrolador en la práctica. En el ejemplo, el DTE envía datos binarios "11011101" al DCE y el DCE transmite la secuencia binaria "11010101" al dispositivo DTE. [9] El RS232 ayuda a definir los estándares eléctricos en los que se va a trabajar el microcontrolador, los modos operativos, los niveles de voltaje comunes y la cantidad de bits que se transfieren entre el ordenador y el microcontrolador. La interfaz RS232 proporciona transferencia de datos diseñados para controlar la comunicación serial.[9]
+
+La distancia entre los dispositivos afecta directamente la velocidad de comunicación. La comunicación serie se puede establecer en modo dúplex completo o semidúplex. En este caso utilizamos modo dúplex completo, el cual permite que los datos se envíen y reciban simultáneamente usando diferentes hilos para la transmisión y recepción. Por otro lado en una implementación semidúplex, se utiliza una sola línea para transmitir y recibir los datos, lo que resulta en una operación más limitada. 
+
 **Arduino:** posee tanto un software como hardware, ya que es un instrumento que va relacionado con una plataforma electrónica de código abierto utilizada para la creación de proyectos de la misma área. [] El hardware está compuesto por una placa física programable y cables especiales para su uso. que transmitirá los datos al ordenador. Son caracterizadas por leer entradas, en el caso de esta práctica de sensores, o datos ingresados por el usuario.
 > ![image](https://user-images.githubusercontent.com/111095716/184413530-75a08adf-509e-4c3d-a976-a23a1cb9c803.png)
 
@@ -36,14 +44,24 @@ Para este proyecto se necesitó tanto software como hardware:
 > ![image](https://user-images.githubusercontent.com/111095716/184425765-6663f0c7-7d91-4d70-b881-4f0681730ef0.png)
 
 
-**Fotorresistencia:**
+**Fotorresistencia:** La fotorrestencia es un componente electrónico muy utilizado y visto en la materia de optoelectrónica, este pequeño componente posee una resistencia interna variable la cual aumenta o disminuye dependiendo de la luz que este incidiendo en el.[8]
+> ![image](https://user-images.githubusercontent.com/111095716/184431043-98f0a601-fc2f-471c-8946-423685794e8f.png)
 
-**Ultrasónico:** es un sensor que sirve para detectar la distancia de un objeto a través de ondas de sonido. Estas ondas se utilizan en altas frecuencias para que el oído humano no sea capaz de percibirlo y así no moleste o interfiera con el día a día. El nombre de ultrasonido se refiere a cualquier tipo de frecuencia que este por encima de los 20Khz que es más de lo que el odio puede percibir.
+
+**Ultrasónico:** es un sensor que ayuda a detectar la distancia de un objeto a través de ondas de sonido. Estas ondas se utilizan en altas frecuencias para que el oído humano no sea capaz de percibirlo y así no moleste o interfiera con el día a día.[7]
+> ![image](https://user-images.githubusercontent.com/111095716/184431107-5e2fc445-ef79-4413-a465-c27c4a4ca6b2.png)
+
 
 ## Conceptos teóricos
+Para los conceptos básicos se utilizó programación en Arduino, la cual ayuda a la creación de la sintaxis de unión entre los 3 tipos de sensores: temperatura, intensidad lumínica y distancia. Como otro punto se utilizó Arduino para comunicación entre el protocolo RS232, como se puede observar mas arriba en el esquemático utilizado para explicar su funcionamiento y comunicación. También se hizo uso de la programación de Mat Lab la cual ayuda a la creación de la interfaz, además de ello necesitando conceptos básicos de comunicaciones de tipo serial. Como consiguiente se necesitan conocimientos y conceptos básicos en acondicionamiento de los sensores utilizados anteriormente para el buen uso de los mismos,  conocimiento sobre la lógica digital para que las comunicaciones pasen sin ningún error básico como los ceros lógicos. Sobre los conceptos teóricos se tienen los diferentes sensores de temperatura, intensidad lumínica y distancia. El primero un LM35, sensor de temperatura, usualmente se conecta a fuentes de 5V, para entregar la lectura en una salida analógica directamente en grados centígrados. Por cada grado centígrado medido, entregara en su salida un valor de voltaje de 10 mV. En segundo lugar, se tiene el sensor de intensidad lumínica el cual es una fotorresistencia, funcionando gracias a su composición que es el sulfuro de cadmio (CdS). Este componente tiene la capacidad de modificar su resistencia de acuerdo con la cantidad de luz que reciba, la energía va a liberar electrones, razón por la que el material se hace más conductor y por ende disminuye la resistencia. Y por ultimo se tiene el sensor de distancia, denominado Sensor Ultrasónico, el cual su tecnología ultrasónica funciona basándose en principios acústicos. El sensor emite pulsaciones acústicas cortas a través del aire, y de esta forma detecta objetos que después reflejará. Lo que mide el sensor es el tiempo entre emitir el pulso y la recepción de este, razón por la que el sensor ultrasónico es de los instrumentos más confiables en medición. 
 
 ## Resultados
+
+
+
 ## Conclusiones
+
+Haciendo uso del protocolo, permitió al micrcontrolador leer de manera continua el valor de cada variable para los sensores de temperatura, distancia y luminisidad, ya sea individualmente como al mismo tiempo. Al seleccionar el botón actualizar, las tres variables se muestran correcta y continuamente. Todo esto se logra observar gracias a la interfaz gráfica desarrollada con Matlab, en la que cuando se accede a cada botón y permite hacer la selección, se puede visualizar cada una de las variables de acuerdo a su correspondiente sensor.  
 ## Bibliografía
 > [1] por, “Informe comunicación por protocolo RS-232 - Trabajos - Carlos319339,” Clubensayos.com, Oct. 22, 2021. https://www.clubensayos.com/Tecnolog%C3%ADa/Informe-comunicaci%C3%B3n-por-protocolo-RS-232/5382746.html (accessed Aug. 12, 2022).
 > [2] Microsoft, “Visual Studio Code,” Visualstudio.com, Nov. 03, 2021. https://code.visualstudio.com/docs/supporting/FAQ (accessed Aug. 12, 2022).
@@ -52,6 +70,10 @@ Para este proyecto se necesitó tanto software como hardware:
 > [5] Redacción, “Protoboard,” Descubrearduino.com, Mar. 09, 2020. https://descubrearduino.com/protoboard/ (accessed Aug. 12, 2022).‌
 > [6] “Sensor de Temperatura analógico LM35,” Naylamp Mechatronics - Perú, 2021. https://naylampmechatronics.com/sensores-temperatura-y-humedad/234-sensor-de-temperatura-analogico-lm35.html#:~:text=LM35%20es%20un%20sensor%20de,una%20precisi%C3%B3n%20de%200.5%C2%BAC. (accessed Aug. 12, 2022).
 > [7] Ingeniería Mecafenix, “Aprende como funcionan los sensores ultrasónicos,” Ingeniería Mecafenix, Jun. 2021. https://www.ingmecafenix.com/automatizacion/ultrasonico/ (accessed Aug. 12, 2022).
+> [8] https:// “Fotorresistencia: Definición, características y tipos - IngenieríaElectrónica,” IngenieríaElectrónica, Jan. 12, 2017. https://ingenieriaelectronica.org/fotorresistencia-definicion-caracteristicas-y-tipos/ (accessed Aug. 12, 2022).
+> [9] Serial Port Monitor, “Serial Port Monitor,” Serial Port Monitor, Apr. 02, 2020. https://www.serial-port-monitor.org/es/articles/serial-communication/rs232-interface/#:~:text=de%20enlace%20RS232-,%C2%BFQu%C3%A9%20es%20el%20protocolo%20RS232%3F,de%20la%20conexi%C3%B3n%20serie%20RS232. (accessed Aug. 12, 2022).
+‌
+‌
 ‌
 ‌
 ‌
