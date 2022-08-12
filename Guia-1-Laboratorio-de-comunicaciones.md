@@ -9,12 +9,21 @@ Lo primero que se realiza es el código de la interfaz gráfica asignando 4 boto
 Con esta práctica se busca aprender a manejar la comunicación necesaria para un RS232, evaluando los conocimientos necesarios para diseñar la interfaz y ver el comportamiento de cada señal, reconociendo las diferentes maneras de optimizar procesos digitales.
 
 ## Esquema
-![Optional Text](C:/Users/juanj/Downloads/esquema.jpg)
+![Esquema Protocolo de comunicación RS232](https://user-images.githubusercontent.com/111095716/184332602-f8c8e3c1-bd85-431c-91db-00cc11546a64.jpg)
 
 ## Materiales
+Para este proyecto se necesitó tanto software como hardware:
+
+**Software:**
+
+**Visual Studio Code:** Se utilizó Visual Studio Code como editor de código principal para el usó de **Python**. Este utiliza apoyo con las operaciones necesarias para la ejecución de tareas y control las variables otorgadas por el lenguaje de programación. Proporciona las herramientas que los desarrolladores necesitan para un ciclo rápido de compilación.[2]
+
+**Python:** 
 ## Conceptos teóricos
 ## Resultados
 ## Conclusiones
 ## Bibliografía
 > [1] por, “Informe comunicación por protocolo RS-232 - Trabajos - Carlos319339,” Clubensayos.com, Oct. 22, 2021. https://www.clubensayos.com/Tecnolog%C3%ADa/Informe-comunicaci%C3%B3n-por-protocolo-RS-232/5382746.html (accessed Aug. 12, 2022).
+> [2] Microsoft, “Visual Studio Code,” Visualstudio.com, Nov. 03, 2021. https://code.visualstudio.com/docs/supporting/FAQ (accessed Aug. 12, 2022).
+‌
 ‌
