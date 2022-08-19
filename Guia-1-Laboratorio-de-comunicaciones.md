@@ -60,100 +60,12 @@ Para los conceptos básicos se utilizó programación en Arduino, la cual ayuda 
 
 ***Código de Arduino***
 Para la comunicación serial y poder enviar los datos a la interfaz gráfica se utilizó este código en el software Arduino:
-
-> const int LM = A0;
-
-> const int FR = A1;
-
-> const int Trigger = 3;
-   
-> const int Echo = 4;
-  
->  int LmValue = 0;
-
->  int FrValue = 0;
-
->  char lec;
-
-> void setup() {
-
->   Serial.begin(9600);
-
->   pinMode(Trigger, OUTPUT); 
-
->   pinMode(Echo, INPUT); 
- 
->   digitalWrite(Trigger, LOW);
-
-> }
-
-> void loop() {
-
->   ////////////////////////////////// ULTRASONICO ////////////////////////////////////////////////
-
->   long t; //timepo que demora en llegar el eco
-
->   int d; //distancia en centimetros
- 
->   digitalWrite(Trigger, HIGH);
-
->   delayMicroseconds(10); 
-        
->   digitalWrite(Trigger, LOW);
-
->   t = pulseIn(Echo, HIGH); //obtenemos el ancho del pulso
-
->   d = t/59;   //135
-
-  
->   /////////////////////////////////////////// LM 35 /////////////////////////////////////////////
-  
->     LmValue= analogRead(LM);  //50
-
-
->   ////////////////////////////////// FOTORESISTENCIA ////////////////////////////////////////////
-
->     FrValue = analogRead(FR); //1023M 40m
-
-    
->   ////////////////////////////////// COMUNICACION ///////////////////////////////////////////////
-
->   if (Serial.available() != 0){
-
->        lec = Serial.read();
-
->         if (lec == 'a'){
-
->                 Serial.print(d);
-
->        }else if (lec == 'b'){
-
->           Serial.print(LmValue);
-
->        }else if(lec == 'c'){
-
->           Serial.println(FrValue);
-
->        }else if (lec == 'd'){ 
-     
->           Serial.print(d);
-
->           Serial.print(";");
-
->           Serial.print(LmValue);
-
->           Serial.print(";");
-
->           Serial.println(FrValue); 
- 
->        }
-
->   }
-
->  delay (200);
-
-> }
-
+![image](https://user-images.githubusercontent.com/111095716/185703934-0a971d75-79e2-4b69-aaac-b54270c3af9d.png)
+![image](https://user-images.githubusercontent.com/111095716/185704040-2e00cbd4-59dd-4089-b409-4d2e4b4bfccc.png)
+**MATLAB**
+![image](https://user-images.githubusercontent.com/111095716/185704125-f1548363-99b2-449c-958b-9ab0dbefdd55.png)
+![image](https://user-images.githubusercontent.com/111095716/185704177-a79ed6a7-89f3-4b7a-b0d8-e7cc26d558b5.png)
+![image](https://user-images.githubusercontent.com/111095716/185704193-14b1b4a8-0927-41e6-854f-8af7717f6231.png)
 
 ## Conclusiones
 
